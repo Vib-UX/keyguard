@@ -1,0 +1,593 @@
+{
+  "address": "tb1pqqqqp399et2xygdj5xreqhjjvcmzhxw4aywxecjdzew6hylgvsesf3hn0c",
+  "note": "Synthetic demo fixture. Not a funded wallet.",
+  "stats": {
+    "tx_count": 60,
+    "funded_txo_count": 12,
+    "spent_txo_count": 58,
+    "balance_sats": 125000
+  },
+  "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+  "signatures": [
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000000",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "aff4313436d84e8a327055fc1faa6db884ecc2ff686a47a31df712b7387ad7dd",
+      "s": "6724861f31785070836fcee4cf6a901452fb7d55bf73fa22212f88d7bf0b5d3f",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000001",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "91b5eda1ee5004b09c9825e65277ca6bbc661c590cac0c19f033cf7a9e1c4ed5",
+      "s": "ecc7dd82d8fc04be9cdc014d87c46c4e1418578f7cbe88c8bb8af5a48591c65e",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000002",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "12e6f8d68f6934b8972b3c303421b4a969957cff5b8be389c4fbcc24e1644c2a",
+      "s": "2f5fe4c2165e3285a45b5f1a87178a7393c2600799e2ba150cda91df096fda16",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000003",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "19d0954f6cf010c808e7a784bcceef7d6c6b79feae1147170550ba5259bb8981",
+      "s": "89cdc1731d4bff3319becb5bd27cec8b8de976b7ba73a1c4d89534ecb7550f28",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000004",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "dc3adad5ad2d4513f9da67be4f3f1c263536d70cc86829c6f4fbaf6f803d205c",
+      "s": "532a5c9bdeb572aca2acf99d10833fb280573457dc15bd970ad4607e20ca4269",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000005",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "27de540d1de8862c19e2f7bc6f3ea5943e973f1ddfc38e698cd440b4a6d12854",
+      "s": "4ccb42e821653758a33bd048b4c0f643b8bed2ec9b1764fd345456f7f81c96de",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000006",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "31261811bdc640ccd79ebd64dc5eac19d75b0e8c3fde7e3172a2f8ce511d0328",
+      "s": "6cba2af05f3b4f4208782beee8364eb6f0e42221f73c8375fc8aee4b00848b62",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000007",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "aff4313436d84e8a327055fc1faa6db884ecc2ff686a47a31df712b7387ad7dd",
+      "s": "6724861f31785070836fcee4cf6a901452fb7d55bf73fa22212f88d7bf0b5d3f",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000008",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "3da7c5964547ed1b12d05c9ffc3c0702f61a8d05fbf83d7ec6551ca9d911dd4d",
+      "s": "f623dfa54572ff97f81cc812c44087cb0254fb79d1c4d0b5bb49e95cdf6848c4",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000009",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "0b41bdeb861267cdd2224a7f5ee78e20f1402f65c1e6565cdab01b2d19591026",
+      "s": "f0cdf3fb07a8a72c6bbbee182089aa029e08ed76b5588ab2e7c7a648e5855f35",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000000a",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "0b27eeffda02c556910450e65c1a52aaa21521f2da34871d955a8a7e0a061d1e",
+      "s": "82fcfdfee0bc91e3fb321a93fadd323480db2f302e8a93eeb88d794181d1be8a",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000000b",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "cea47a5e2e47b41fe48ab5b33782bc6d1a4bee941979f7ed901a91f6a0d60c44",
+      "s": "371a4a9b485e00a6a2a2dc7df29cb98035fac859d9554f402f710f4c04bfb16f",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000000c",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "65072b730e3be2f4eb7b7edd1b389c838d77f60cde4215f969af246f6aa39875",
+      "s": "351308daefded198a66a9feb1119f6dda77ea7b07fde76fbaf5e9caed1c99fe7",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000000d",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "2c3f3d51dbbdca6767a7fa5214ba9762e91258ea24e718dbb0b0117b091cad36",
+      "s": "878ce16caeb7eb19e2ccf3071ad4e07fb07e1cc51aa372e3a3945df98b0588e3",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000000e",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "93994dd8673cdda8d98c04f85b7dbff09bab29483af1d5ea47ab7b5534ca317d",
+      "s": "73a23dc4d70a9f1ee7d9fb2bf6b5a71d350a4f7094ca9eebf6db6ba4b4310421",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000000f",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "657554634283d6e1537fc2df0f26f855c3e230e3a2e8e831fdf21337c1a13d45",
+      "s": "0da2e3eb50dbff1d720d2319f9fd4344fab1e8ff1fbb2aaf9a70c680d280b26d",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000010",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "10c0b6881405cc01beb8490d3dec64824dc77dbdc3a65ac5301c52703613f2c6",
+      "s": "71a2151db6752fcd17b6b18f8df62a203cc54752cdd77ec25856a83c37362d02",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000011",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "535d30e0fd265af4c22d4e8a75ec8dc71aab2359eff472744213e61b844f62b1",
+      "s": "1d49f3ca28427be50b1a96d31b02434aa394f95006b30960c6d272d26fe1f90d",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000012",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "c3637648de744d4d13edd6df341d2d811ecb347b757c9235fbf4ad7a3ad22bbe",
+      "s": "4f6b1e13690d33577c423044248c7c82eb73c18c26a136c39c69a70fc44b71b4",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000013",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "d8cbbeacbf62abcbdb721a428c2bb1f2d212d345d0005be8d3bdf96b7af78fbd",
+      "s": "690a6abf5a57b9e28b40ecad4f7e4ba054d63d639b53495a416e9c87c2648a8d",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000014",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "482e9789f11c6530eb4f3610bfcc46e85432162378e4cbcd6066d0d14ad7fd1e",
+      "s": "c85e24ba07d2ef81070ddf1dd7253fef086e282b4f77608971a7100376de17c5",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000015",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "b64412e5fa30f2d527dc246e0c62b28420107ba13e3d8c4734b72d929e16c9ae",
+      "s": "d528bab2a3bd79432ccd106279af35ea02db48b8a8b6928f51608e96788ae671",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000016",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "1578238dd6d1c11c2f579b4466f28f589fe65f559502e59f48cc342e0827ff12",
+      "s": "da4ccc266d8bde3b52de58ebde540120f3410953256173c27c9ad96eff0a426b",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000017",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "bb4eb55df7879f2e2a343b4e92beefb33bc410e8f320c1a6f52bfb61ca53946c",
+      "s": "183275adb2e9988ead1f3d4028d4cd55bf1efefa30a1202f4315284befe1eb6c",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000018",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "fd6baa733504c10eaa68aa065a98dc6b9b9ea965aff283af77a2e6677eff1281",
+      "s": "6c167620c689a6178a509061af17a840aedd62b0594f23d44ef979a44a34f051",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000019",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "382b58968913fbcc16918054897b0ad5faa47ac18bb105f12bd352206a1d7bf9",
+      "s": "6eed27ab3a3f98794335e4fb26d36549d9234e505019f6c943219680cd84c3e3",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000001a",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "cc1329aeaa49070d439fa6a80b5864b099589a4b47bde51c62da74fef124c1c2",
+      "s": "65f0bd1cc09c23f907c850ad529df4728b79233ccabcd8440b7887db58038572",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000001b",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "35904607926748e11d7b08135ccbe59c737e3a2a788168e8d27ad9a91ac2969e",
+      "s": "d9d0cc882dc0597e91d03ce012d8e9c746a4e11d9adea3af3bd9ea76b6ca84b7",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000001c",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "3f9b966f24ba1f54de5ee52542d76155b4053fe7c302c125ebc62483491089c4",
+      "s": "5c68c9578a5f1c019b12b3b4e66083cac8b63127d04b6fc0852faac900b7eb1f",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000001d",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "046424f35b0718faee0ca0a838ce8c4585a29cf625de0eef4ba5b13ced363e38",
+      "s": "db9ad141fce01fb11c3cd2b88eec7e8ce748434cf306b44e76c556fe16ce5a3c",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000001e",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "b264cd8c150af02eee8108deae2a2c1319a8a5eb9fae32b8ec274e8ee9c52dd1",
+      "s": "5c525791bf153abe0d3a8de3d0d4c30abe5ca51c29e2de27913afa5fad0391a0",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000001f",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "8088867a06c2470f94565fbdccbf6da739bcb317e214e3e4b38b1e9cf08a9535",
+      "s": "a7933a60cde62db98d29991cb31dd347fb69ce3b6718e61c21bdcba1afc2c415",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000020",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "0058b2818a6fce02223d2657080df442c780bda0161252db30ba71af8c7fb6c6",
+      "s": "ec64b2c609f594613bb2d62b17f935d1d4b87009e0987dcff985673cb5eec763",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000021",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "fd061dab231d8ebbda952592e82e51eca591c9d13bfeb76739900b8c87eb1802",
+      "s": "90be9f5ecc51484ce47f650325164fd639dc550918289cdab8ad3e87ef74746a",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000022",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "2d7d69bdaf9b16d4ca47e734d97f8f9c9c5a5c86d56a712e76f762dcf25b870f",
+      "s": "632657a2e75845288500b6ded4b1150ae67dadb3bf101d6d86a7c49fe1692225",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000023",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "77a42c1d6053470ca58b3ed7ed11c406ee0ae7652454c38ae31c71900ba3efbd",
+      "s": "481cc0a456f7996370450b447f2ee44f05d10f27c829d86c591f8e36059e9319",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000024",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "2aae54ff67360024c1e47011f5bf265551646a51ba3a0eb0da93a348afe9775b",
+      "s": "24c2573ee2641ee30389c2e2edbc9a0cdf4cf0ba7b0f4af7cb7e216a94c3dbd0",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000025",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "d5ad8c010fd10d60f4cae3bbbfa1d883486c6acad0d6f5427944093bc214b2d5",
+      "s": "be8714a4233889736fb4fc69242334d96457e82067bdeea62196290a7e691aa7",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000026",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "267a06a7ddc58f26b8c29be4c61896588a910f71817c965e16340ad475b4c47e",
+      "s": "54246eb9517672fb79bca416dc28d2ab40019290088253093bb95dad6fb799ef",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000027",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "e8de22912fbc59a57305a37f9a04a7fbf7dbd409b1e822881b4ba460f2c9146f",
+      "s": "20e740165c7cfedf46517bffd6fe52368f4abe9c03394aa6e7f89dff2d8aeb37",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000028",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "85cbb9dc869ef1a642e80ca8ad4c40aebc50392c0ac84f74c428c88ee29db02d",
+      "s": "ef659231fa6e4192957a5a9ba0e1c15a1d6391482d5f0606293b46021356c410",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000029",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "069ec083974b4a29dd6bde33ac45f8c5b13549030e52e35ba2a74a9946fc0f81",
+      "s": "9b06fe3e3622171745ca05d86711ce0bca00c56a2f1ccbc8b8f8d551608f6392",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000002a",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "7e8cf10d3fb101227b95fa67ee60f5d4531f404afb57a98ffd6b238b0082248d",
+      "s": "b2e7cc1bcc0036f00dea13b8d03a5c9a719fe69c27b993a044acdeef11f2974b",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000002b",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "032e2285b50d54e56b1841c5939c8f22bc86208ab609763b42c61368e1dfc52e",
+      "s": "a32d4b70f9ee1b4f70a8b8fdaaad1c5a464c9080161b29087c91bc6ad367ae55",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000002c",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "b4a10a80a4d6be6ee821cc45e908f3d96d436285bf67cc3f412f1114de1fd35c",
+      "s": "8d25926399c31841f342cae10e5a44aaf37c884ceef17b4df15c66e6c7095972",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000002d",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "b0a6313b2f32bc49a9dd85f42bbf092d93cdd52c6fd42d4babb3b58d1a06180f",
+      "s": "735991ba841bff604c265736637bd78cd63824083d5d62e25d83d7097b534fca",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000002e",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "a59c545f160ce2ef7fd9c8393afe24e895706625d2e14c20c6388ce351e261c1",
+      "s": "3dc3e1c94e8178ee6b0e233bb49042ee3eea4d96f61b16dbcd8c99e0001ff559",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture00000000000000000000000000000000000000000000000000000000002f",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "0a3fc8f87b62b6bf4c6d23fde0218e3c256c150fc64ee2696971785ca999a68f",
+      "s": "a99ceb188607e940b8431f1c062fe35621ed2c164b0b3f20fb710807b9fc743e",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000030",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "ae3963c1928ab935ce427857e847280b0e370b3725167533cdf421a6d7263b6f",
+      "s": "fb8635e0420227c85fd79c93990445426f9a9ad538f2cf8f3ce3e059d45a4f9f",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000031",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "a0716f4d5d799daf867910cfd3236d17c07d613905dfdb091732de44146abab4",
+      "s": "31837f4938aaa3b0f3d430daff31a610e5fd8b93e19e6eda235575bd69000e0f",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000032",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "98109624614c23c0890fb78d28f0cf845b3d97cd586c3e0a120061cd2715a431",
+      "s": "555ef65ab3372826541ab7ba916e5ed769c1d454dfb5c9b7a1793ba34ec4289d",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000033",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "1589c3e5222b2accb3329d9fba2e1ddd6192be3b2cf25c2bdfbb4e12a185ca08",
+      "s": "e2eab24d3652a326de6224cc8758205a28aee117f1b85ab6c8565a10eabed458",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000034",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "dd7fd8f4ead89ef9c7405ee7d9720a58d3202ae6f8c524f772b0e6c7bd0ae509",
+      "s": "1eab2cf2ed159fbcdad39776103d7b75faeba51fe308579d3976909ccf3c106c",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000035",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "b59dea4701581956c202b4ede289fa90d2144e3f76c736f23d14f4105ed36859",
+      "s": "bd6f92fb0cffbda4d162f1a8a4c0a9aaac458af8af4e19222d68428ebe456751",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000036",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "e2aa911185746584f63ee667eeb348f1301bcf09e901fb31369ad7e1e1d0fc22",
+      "s": "bdd06e89d6b3ad4ea9e6cd21e52d342af59efc3c89aa6df1350fe8fb6061b4e9",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000037",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "e629b2a896c85e936db394fe95cb6e1686d938fefeaa94a4b4f9f92124c41898",
+      "s": "8763339641472afd82f8a9ae115fbdbd2aed0cda02422f50458c10f18b98f527",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000038",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "f8123e86939fafe9825d4fc2a4722ed8825fe322089d41fb6993d22b27bd6461",
+      "s": "4dd0bf4bea3813956288c3785f2e957c4a6e73f4b0a1ecf51e76ec85d5741b93",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    },
+    {
+      "txid": "fixture000000000000000000000000000000000000000000000000000000000039",
+      "vin": 0,
+      "scheme": "schnorr",
+      "r": "d30b1a38d512b8b69bfd246fe7efabafdfc06fd4efaf1141a7f1143b2746f339",
+      "s": "e3b035804ab0572e6baba0c96da9f7c73881e072204afb8b580044b89374765b",
+      "sighash": "00",
+      "pubkey": "2be032a9f6786a75a389c03b87a9049586a3a47f3fce04c76578d9bcc65cbe98",
+      "source": "witness"
+    }
+  ]
+}
