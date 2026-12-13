@@ -1,0 +1,13 @@
+{
+  "name": "keyguard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "KeyGuard Bitcoin address auditor with Bittensor subnets and L402 satoshi settlement",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && npm install --prefix explainer-studio && pip install -r backend/requirements.txt",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "test": "npm test --prefix backend && npm test --prefix frontend && npm test --prefix explainer-studio"
+  }
+}
