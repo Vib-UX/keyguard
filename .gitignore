@@ -10,6 +10,10 @@ coverage/
 frontend/dist/
 backend/dist/
 explainer-studio/
+KEYGUARD_CONTEXT.md
+KEYGUARD_STORYBOARD.md
+keyguard-context.md
+keyguard-storyboard.md
 contracts/out/
 contracts/cache/
 contracts/lib/
